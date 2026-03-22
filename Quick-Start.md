@@ -3,7 +3,7 @@
 ## Install & Run
 
 ```bash
-npx weixin-bot
+npx wx-ai-bot
 ```
 
 First time? Interactive setup walks you through everything:
@@ -33,28 +33,28 @@ No browser needed. QR code renders directly in your terminal:
 
 ```bash
 # OpenAI
-npx weixin-bot --provider openai --api-key sk-xxx
+npx wx-ai-bot --provider openai --api-key sk-xxx
 
 # Claude
-npx weixin-bot --provider claude --api-key sk-ant-xxx
+npx wx-ai-bot --provider claude --api-key sk-ant-xxx
 
 # Free local AI
-npx weixin-bot --provider ollama --model llama3
+npx wx-ai-bot --provider ollama --model llama3
 
 # Coding agent via WeChat!
-npx weixin-bot --provider codex --api-key sk-xxx
+npx wx-ai-bot --provider codex --api-key sk-xxx
 
 # Environment variables
-OPENAI_API_KEY=sk-xxx npx weixin-bot
+OPENAI_API_KEY=sk-xxx npx wx-ai-bot
 
 # Echo mode (testing)
-npx weixin-bot --echo
+npx wx-ai-bot --echo
 ```
 
 ## Re-login
 
 ```bash
-npx weixin-bot --login
+npx wx-ai-bot --login
 ```
 
 ## Reset Everything

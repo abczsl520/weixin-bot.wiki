@@ -3,7 +3,7 @@
 **One command. Your WeChat AI bot is live.**
 
 ```bash
-npx weixin-bot
+npx wx-ai-bot
 ```
 
 ## 📚 Documentation

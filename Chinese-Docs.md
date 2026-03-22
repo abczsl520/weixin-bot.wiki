@@ -3,7 +3,7 @@
 ## 一键启动
 
 ```bash
-npx weixin-bot
+npx wx-ai-bot
 ```
 
 扫码 → 选 AI → 搞定。就这么简单。

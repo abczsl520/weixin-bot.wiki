@@ -3,7 +3,7 @@
 ## CLI Options
 
 ```
-npx weixin-bot [options]
+npx wx-ai-bot [options]
 
 Options:
   --provider <name>   openai | claude | gemini | ollama | codex | claude-code | custom
@@ -48,10 +48,10 @@ Users can send these to the bot in WeChat:
 ### Reset config
 ```bash
 rm ~/.weixin-bot/config.json
-npx weixin-bot  # Will run interactive setup again
+npx wx-ai-bot  # Will run interactive setup again
 ```
 
 ### Force re-login
 ```bash
-npx weixin-bot --login
+npx wx-ai-bot --login
 ```

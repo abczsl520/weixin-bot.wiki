@@ -19,32 +19,32 @@
 
 ### OpenAI
 ```bash
-npx weixin-bot --provider openai --api-key sk-xxx --model gpt-4o
+npx wx-ai-bot --provider openai --api-key sk-xxx --model gpt-4o
 ```
 Default: `gpt-4o-mini` · [Get API key](https://platform.openai.com/api-keys)
 
 ### Claude
 ```bash
-npx weixin-bot --provider claude --api-key sk-ant-xxx
+npx wx-ai-bot --provider claude --api-key sk-ant-xxx
 ```
 Default: `claude-sonnet-4-20250514` · Native Messages API · [Get API key](https://console.anthropic.com/)
 
 ### Gemini
 ```bash
-npx weixin-bot --provider gemini --api-key xxx
+npx wx-ai-bot --provider gemini --api-key xxx
 ```
 Default: `gemini-2.0-flash` · Free tier available · [Get API key](https://aistudio.google.com/apikey)
 
 ### Ollama (Local, Free)
 ```bash
 ollama serve  # Start Ollama first
-npx weixin-bot --provider ollama --model llama3
+npx wx-ai-bot --provider ollama --model llama3
 ```
 Runs entirely on your machine · [Install Ollama](https://ollama.ai)
 
 ### Custom
 ```bash
-npx weixin-bot --provider custom --base-url https://api.openrouter.ai/v1 --api-key xxx
+npx wx-ai-bot --provider custom --base-url https://api.openrouter.ai/v1 --api-key xxx
 ```
 Works with: OpenRouter, Groq, Together AI, vLLM, any OpenAI-compatible endpoint.
 
@@ -57,14 +57,14 @@ These aren't chatbots — they're **coding agents**. They can read files, write 
 ### Codex (OpenAI)
 ```bash
 npm i -g @openai/codex  # Install CLI first
-npx weixin-bot --provider codex --api-key sk-xxx
+npx wx-ai-bot --provider codex --api-key sk-xxx
 ```
 Send "write a Python script that..." via WeChat → Codex writes actual code on your machine.
 
 ### Claude Code (Anthropic)
 ```bash
 npm i -g @anthropic-ai/claude-code  # Install CLI first
-npx weixin-bot --provider claude-code --api-key sk-ant-xxx
+npx wx-ai-bot --provider claude-code --api-key sk-ant-xxx
 ```
 Same concept, powered by Claude. Default model: `sonnet`.
 

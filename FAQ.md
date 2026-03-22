@@ -3,7 +3,7 @@
 ## General
 
 ### What is this?
-`weixin-bot` is a one-command tool that turns your WeChat into an AI chatbot. Run `npx weixin-bot`, scan a QR code, and your bot is live.
+`wx-ai-bot` is a one-command tool that turns your WeChat into an AI chatbot. Run `npx wx-ai-bot`, scan a QR code, and your bot is live.
 
 ### Is this safe? Will my account get banned?
 This uses WeChat's **official iLink Bot API** — a legitimate bot platform by Tencent. It's not a hook or hack. Zero ban risk.
@@ -22,10 +22,10 @@ Only messages that users **send directly to the bot**. It cannot monitor group c
 Try making your terminal window wider, or use the URL fallback printed below the QR code.
 
 ### "Session expired" keeps happening
-WeChat tokens expire periodically. `weixin-bot` auto-reconnects up to 5 times. If it keeps failing, try `npx weixin-bot --login`.
+WeChat tokens expire periodically. `wx-ai-bot` auto-reconnects up to 5 times. If it keeps failing, try `npx wx-ai-bot --login`.
 
 ### How do I change AI provider?
-Delete `~/.weixin-bot/config.json` and run `npx weixin-bot` again, or pass `--provider` flag directly.
+Delete `~/.weixin-bot/config.json` and run `npx wx-ai-bot` again, or pass `--provider` flag directly.
 
 ### Can I use a proxy?
 Yes, use `--provider custom --base-url https://your-proxy.com/v1 --api-key xxx`.

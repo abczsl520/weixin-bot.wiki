@@ -46,5 +46,5 @@ After 5 failed attempts, `weixin-bot` exits with an error message.
 If auto-reconnect fails, force a fresh login:
 
 ```bash
-npx weixin-bot --login
+npx wx-ai-bot --login
 ```

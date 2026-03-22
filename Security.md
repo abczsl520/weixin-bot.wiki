@@ -60,7 +60,7 @@ Exceeding limits → friendly "请稍等" response.
 
 1. Prefer environment variables over `--api-key` flag:
    ```bash
-   OPENAI_API_KEY=sk-xxx npx weixin-bot
+   OPENAI_API_KEY=sk-xxx npx wx-ai-bot
    ```
 2. Rotate API keys periodically
 3. Use Docker for production
